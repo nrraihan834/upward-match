@@ -1,0 +1,1 @@
+/* Insert the full UpwardMatch React component code here (from assistant update) */
